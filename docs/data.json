@@ -1,7 +1,35 @@
 {
-  "last_updated": "2026-11-14T21:57:43.828751",
+  "last_updated": "2026-11-21T22:45:29.760038",
   "total_count": 30,
   "items": [
+    {
+      "company_name": "피지티",
+      "subscription_start": "2026-12-17",
+      "subscription_end": "2026-12-18",
+      "listing_date": null,
+      "offer_price_range": "18,000~20,000원",
+      "final_offer_price": null,
+      "offer_price_min": 18000,
+      "offer_price_max": 20000,
+      "lead_underwriter": "한국투자증권",
+      "institutional_competition": null,
+      "source": "38커뮤니케이션",
+      "detail_url": "http://www.38.co.kr/html/fund/?o=v&no=2363&l=&page=1"
+    },
+    {
+      "company_name": "이나인페이",
+      "subscription_start": "2026-12-16",
+      "subscription_end": "2026-12-17",
+      "listing_date": null,
+      "offer_price_range": "7,500~10,500원",
+      "final_offer_price": null,
+      "offer_price_min": 7500,
+      "offer_price_max": 10500,
+      "lead_underwriter": "한국투자증권",
+      "institutional_competition": null,
+      "source": "38커뮤니케이션",
+      "detail_url": "http://www.38.co.kr/html/fund/?o=v&no=2361&l=&page=1"
+    },
     {
       "company_name": "제논",
       "subscription_start": "2026-12-14",
@@ -31,6 +59,20 @@
       "detail_url": "http://www.38.co.kr/html/fund/?o=v&no=2360&l=&page=1"
     },
     {
+      "company_name": "엠디에스코리아",
+      "subscription_start": "2026-12-14",
+      "subscription_end": "2026-12-15",
+      "listing_date": null,
+      "offer_price_range": "9,500~11,500원",
+      "final_offer_price": null,
+      "offer_price_min": 9500,
+      "offer_price_max": 11500,
+      "lead_underwriter": "미래에셋증권",
+      "institutional_competition": null,
+      "source": "38커뮤니케이션",
+      "detail_url": "http://www.38.co.kr/html/fund/?o=v&no=2362&l=&page=1"
+    },
+    {
       "company_name": "KTE",
       "subscription_start": "2026-12-14",
       "subscription_end": "2026-12-15",
@@ -46,8 +88,8 @@
     },
     {
       "company_name": "데스틴파워",
-      "subscription_start": "2026-12-14",
-      "subscription_end": "2026-12-15",
+      "subscription_start": "2026-12-11",
+      "subscription_end": "2026-12-14",
       "listing_date": null,
       "offer_price_range": "8,000~11,000원",
       "final_offer_price": null,
@@ -174,7 +216,7 @@
       "company_name": "케이엠에프",
       "subscription_start": "2026-11-24",
       "subscription_end": "2026-11-25",
-      "listing_date": null,
+      "listing_date": "2026-01-01",
       "offer_price_range": "15,000~17,800원",
       "final_offer_price": null,
       "offer_price_min": 15000,
@@ -199,40 +241,12 @@
       "detail_url": "http://www.38.co.kr/html/fund/?o=v&no=2357&l=&page=1"
     },
     {
-      "company_name": "아델",
-      "subscription_start": "2026-11-23",
-      "subscription_end": "2026-11-24",
-      "listing_date": "2026-12-02",
-      "offer_price_range": "18,000~25,000원",
-      "final_offer_price": null,
-      "offer_price_min": 18000,
-      "offer_price_max": 25000,
-      "lead_underwriter": "삼성증권",
-      "institutional_competition": null,
-      "source": "38커뮤니케이션",
-      "detail_url": "http://www.38.co.kr/html/fund/?o=v&no=2345&l=&page=1"
-    },
-    {
-      "company_name": "에스에프씨",
-      "subscription_start": "2026-11-18",
-      "subscription_end": "2026-11-19",
-      "listing_date": "2026-11-27",
-      "offer_price_range": "31,600~36,100원",
-      "final_offer_price": null,
-      "offer_price_min": 31600,
-      "offer_price_max": 36100,
-      "lead_underwriter": "미래에셋증권",
-      "institutional_competition": null,
-      "source": "38커뮤니케이션",
-      "detail_url": "http://www.38.co.kr/html/fund/?o=v&no=2349&l=&page=1"
-    },
-    {
       "company_name": "유캐스트",
       "subscription_start": "2026-11-18",
       "subscription_end": "2026-11-19",
       "listing_date": "2026-11-30",
-      "offer_price_range": "19,000~23,000원",
-      "final_offer_price": null,
+      "offer_price_range": "19,000원",
+      "final_offer_price": 19000,
       "offer_price_min": 19000,
       "offer_price_max": 23000,
       "lead_underwriter": "유진투자증권",
@@ -407,20 +421,6 @@
       "institutional_competition": 684.73,
       "source": "38커뮤니케이션",
       "detail_url": "http://www.38.co.kr/html/fund/?o=v&no=2333&l=&page=1"
-    },
-    {
-      "company_name": "인텔리빅스",
-      "subscription_start": "2026-10-21",
-      "subscription_end": "2026-10-22",
-      "listing_date": "2026-10-30",
-      "offer_price_range": "9,000원",
-      "final_offer_price": 9000,
-      "offer_price_min": 7600,
-      "offer_price_max": 9000,
-      "lead_underwriter": "미래에셋증권",
-      "institutional_competition": 1410.87,
-      "source": "38커뮤니케이션",
-      "detail_url": "http://www.38.co.kr/html/fund/?o=v&no=2328&l=&page=1"
     }
   ]
 }
