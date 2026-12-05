@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-28T23:20:21.563823",
+  "last_updated": "2026-12-05T23:49:15.290105",
   "total_count": 30,
   "items": [
     {
@@ -15,6 +15,20 @@
       "institutional_competition": null,
       "source": "38커뮤니케이션",
       "detail_url": "http://www.38.co.kr/html/fund/?o=v&no=2348&l=&page=1"
+    },
+    {
+      "company_name": "BNK스팩4호",
+      "subscription_start": "2027-01-11",
+      "subscription_end": "2027-01-12",
+      "listing_date": null,
+      "offer_price_range": "2,000~2,000원",
+      "final_offer_price": null,
+      "offer_price_min": 2000,
+      "offer_price_max": 2000,
+      "lead_underwriter": "BNK투자증권",
+      "institutional_competition": null,
+      "source": "38커뮤니케이션",
+      "detail_url": "http://www.38.co.kr/html/fund/?o=v&no=2365&l=&page=1"
     },
     {
       "company_name": "범한메카텍",
@@ -118,7 +132,7 @@
       "company_name": "데스틴파워",
       "subscription_start": "2026-12-11",
       "subscription_end": "2026-12-14",
-      "listing_date": null,
+      "listing_date": "2026-01-01",
       "offer_price_range": "8,000~11,000원",
       "final_offer_price": null,
       "offer_price_min": 8000,
@@ -171,26 +185,12 @@
       "detail_url": "http://www.38.co.kr/html/fund/?o=v&no=2359&l=&page=1"
     },
     {
-      "company_name": "이노보테라퓨틱스",
-      "subscription_start": "2026-12-07",
-      "subscription_end": "2026-12-08",
-      "listing_date": "2026-09-30",
-      "offer_price_range": "20,000~24,000원",
-      "final_offer_price": null,
-      "offer_price_min": 20000,
-      "offer_price_max": 24000,
-      "lead_underwriter": "한국투자증권",
-      "institutional_competition": null,
-      "source": "38커뮤니케이션",
-      "detail_url": "http://www.38.co.kr/html/fund/?o=v&no=2351&l=&page=1"
-    },
-    {
       "company_name": "우리투자스팩1호",
       "subscription_start": "2026-12-02",
       "subscription_end": "2026-12-03",
-      "listing_date": null,
-      "offer_price_range": "2,000~2,000원",
-      "final_offer_price": null,
+      "listing_date": "2026-12-14",
+      "offer_price_range": "2,000원",
+      "final_offer_price": 2000,
       "offer_price_min": 2000,
       "offer_price_max": 2000,
       "lead_underwriter": "우리투자증권",
@@ -202,13 +202,13 @@
       "company_name": "엔키화이트햇",
       "subscription_start": "2026-12-01",
       "subscription_end": "2026-12-02",
-      "listing_date": "2026-01-01",
-      "offer_price_range": "13,000~16,500원",
-      "final_offer_price": null,
+      "listing_date": "2026-12-11",
+      "offer_price_range": "16,500원",
+      "final_offer_price": 16500,
       "offer_price_min": 13000,
       "offer_price_max": 16500,
       "lead_underwriter": "신영증권",
-      "institutional_competition": null,
+      "institutional_competition": 523.63,
       "source": "38커뮤니케이션",
       "detail_url": "http://www.38.co.kr/html/fund/?o=v&no=2343&l=&page=1"
     },
