@@ -1,7 +1,21 @@
 {
-  "last_updated": "2026-12-13T07:18:37.765833",
+  "last_updated": "2026-12-19T20:52:15.942479",
   "total_count": 30,
   "items": [
+    {
+      "company_name": "피지티",
+      "subscription_start": "2027-01-26",
+      "subscription_end": "2027-01-27",
+      "listing_date": "2026-09-30",
+      "offer_price_range": "15,000~18,000원",
+      "final_offer_price": null,
+      "offer_price_min": 15000,
+      "offer_price_max": 18000,
+      "lead_underwriter": "한국투자증권",
+      "institutional_competition": null,
+      "source": "38커뮤니케이션",
+      "detail_url": "http://www.38.co.kr/html/fund/?o=v&no=2363&l=&page=1"
+    },
     {
       "company_name": "범한메카텍",
       "subscription_start": "2027-01-25",
@@ -59,6 +73,20 @@
       "detail_url": "http://www.38.co.kr/html/fund/?o=v&no=2360&l=&page=1"
     },
     {
+      "company_name": "제이앤티지",
+      "subscription_start": "2027-01-13",
+      "subscription_end": "2027-01-14",
+      "listing_date": null,
+      "offer_price_range": "21,000~26,000원",
+      "final_offer_price": null,
+      "offer_price_min": 21000,
+      "offer_price_max": 26000,
+      "lead_underwriter": "대신증권",
+      "institutional_competition": null,
+      "source": "38커뮤니케이션",
+      "detail_url": "http://www.38.co.kr/html/fund/?o=v&no=2366&l=&page=1"
+    },
+    {
       "company_name": "BNK스팩4호",
       "subscription_start": "2027-01-11",
       "subscription_end": "2027-01-12",
@@ -73,30 +101,16 @@
       "detail_url": "http://www.38.co.kr/html/fund/?o=v&no=2365&l=&page=1"
     },
     {
-      "company_name": "피지티",
-      "subscription_start": "2026-12-17",
-      "subscription_end": "2026-12-18",
-      "listing_date": "2026-09-30",
-      "offer_price_range": "18,000~20,000원",
-      "final_offer_price": null,
-      "offer_price_min": 18000,
-      "offer_price_max": 20000,
-      "lead_underwriter": "한국투자증권",
-      "institutional_competition": null,
-      "source": "38커뮤니케이션",
-      "detail_url": "http://www.38.co.kr/html/fund/?o=v&no=2363&l=&page=1"
-    },
-    {
       "company_name": "제논",
       "subscription_start": "2026-12-14",
       "subscription_end": "2026-12-15",
-      "listing_date": "2026-01-01",
+      "listing_date": "2026-12-24",
       "offer_price_range": "8,000원",
       "final_offer_price": 8000,
       "offer_price_min": 9700,
       "offer_price_max": 12200,
       "lead_underwriter": "삼성증권",
-      "institutional_competition": null,
+      "institutional_competition": 123.88,
       "source": "38커뮤니케이션",
       "detail_url": "http://www.38.co.kr/html/fund/?o=v&no=2341&l=&page=1"
     },
@@ -110,7 +124,7 @@
       "offer_price_min": 9500,
       "offer_price_max": 11500,
       "lead_underwriter": "미래에셋증권",
-      "institutional_competition": null,
+      "institutional_competition": 1795.57,
       "source": "38커뮤니케이션",
       "detail_url": "http://www.38.co.kr/html/fund/?o=v&no=2362&l=&page=1"
     },
@@ -124,7 +138,7 @@
       "offer_price_min": 8000,
       "offer_price_max": 11000,
       "lead_underwriter": "한국투자증권",
-      "institutional_competition": null,
+      "institutional_competition": 41.38,
       "source": "38커뮤니케이션",
       "detail_url": "http://www.38.co.kr/html/fund/?o=v&no=2356&l=&page=1"
     },
@@ -370,7 +384,7 @@
       "company_name": "영광",
       "subscription_start": "2026-10-22",
       "subscription_end": "2026-10-23",
-      "listing_date": "2026-11-02",
+      "listing_date": "2026-01-01",
       "offer_price_range": "17,000원",
       "final_offer_price": 17000,
       "offer_price_min": 14000,
@@ -407,20 +421,6 @@
       "institutional_competition": 1253.39,
       "source": "38커뮤니케이션",
       "detail_url": "http://www.38.co.kr/html/fund/?o=v&no=2322&l=&page=1"
-    },
-    {
-      "company_name": "크리에이츠",
-      "subscription_start": "2026-10-20",
-      "subscription_end": "2026-10-21",
-      "listing_date": "2026-10-30",
-      "offer_price_range": "15,000원",
-      "final_offer_price": 15000,
-      "offer_price_min": 15000,
-      "offer_price_max": 18000,
-      "lead_underwriter": "삼성증권",
-      "institutional_competition": 6.92,
-      "source": "38커뮤니케이션",
-      "detail_url": "http://www.38.co.kr/html/fund/?o=v&no=2323&l=&page=1"
     }
   ]
 }
